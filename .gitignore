@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+core-wrapper/out/
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+*.env
+play-publisher.json
